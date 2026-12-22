@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETRA Robot Monitoring System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class = "topbar">
+        <div class="brand">
+            <div class="brand-logo">N</div>
+            <div>
+                <h1>NETRA</h1>
+                <p>ROBOT MISSION CONTROL</p>
+            </div>
+        </div>
+        <nav>
+            <a href="#dashboard">dashboard</a>
+            <a href="#fleet">fleet</a>
+            <a href="#telemetry">telemetry</a>
+            <a href="#alerts">alerts</a>
+        </nav>
+        <div class="header-right">
+            <span class="online-dot"></span>
+            <span>SYSTEM ONLINE</span>
+            <strong id="clock">--:--:--</strong>
+        </div>
+            <button id="dipatch-open" type="button">+ Dispatch Mission</button>
+
+        
+    </header>
+    <main class="page">
+            <section class="kpi-grid">
+                <article class="kpi-card">
+                    <span >ROVERS ONLINE</span>
+                    <h2 id="online-count">6/6</h2>
+                    <p>Active rover Units</p>
+                </article>
+                <article class="kpi-card">
+                    <span>AVERAGE BATTERY</span>
+                    <h2 id="average-battery">74%</h2>
+                    <p>Feet battery level</p>
+
+                 </article>
+                 <article class="kpi-card">
+                    <span>OPEN ALERTS</span>
+                    <h2 id="open-alerts">1</h2>
+                    <p>request attential</p>
+                 </article>
+                 <article class="kpi-card">
+                    <span>DISTANCE TODAY</span>
+                    <h2 id="distance-today">13.6km</h2>
+                    <p>Total simulated distance</p>
+                 </article>
+            </section>
+            <section id="dashboard" class="section-heading">
+                <div>
+                    <h2> Fleet Overview</h2>
+                    <p> Monitor all campus rover activities</p>
+
+                </div>
+                <span class="live-tag">✪ LIVE MONITORING</span>
+
+
+            </section>
+            <section class="panel" id="fleet">
+                <div class="panel-title">
+                    <div>
+                        <h2>Fleet Management</h2>
+                        <p>Campus Rover Information</p>
+                    </div>
+                    <input type="search" id="rover-search" placeholder="search">
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Rover ID</th>
+                                <th> Zone</th>
+                                <th> status</th>
+                                <th> battery</th>
+                                <th> temperature</th>
+                                <th> sonar distance</th>
+                                <th> speed</th>
+                            </tr>
+                            <tbody id="fleet-table"></tbody>
+                        </thead>
+                    </table>
+
+                </div>
+                <p class="table-nore"> 
+                    select a rover row to view its sensors
+                </p>
+
+            </section>
+
+        </main>
+        <script src="script.js"></script>
+</body>
+</html>
